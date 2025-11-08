@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #000000; /* black - Pure brand confidence, premium positioning */
+  --color-secondary: #FFFFFF; /* white - Clean canvas, breathing space */
+  --color-accent: #1A1A1A; /* gray-900 - Subtle depth, hover states */
+  
+  /* Background Colors */
+  --color-background: #FAFAFA; /* gray-50 - Soft contrast, extended reading */
+  --color-surface: #F5F5F5; /* gray-100 - Card backgrounds, gentle separation */
+  
+  /* Text Colors */
+  --color-text-primary: #000000; /* black - Maximum readability, strong hierarchy */
+  --color-text-secondary: #666666; /* gray-500 - Supporting information, clear structure */
+  
+  /* Status Colors */
+  --color-success: #2D5016; /* green-800 - Positive actions, completion states */
+  --color-warning: #8B4513; /* amber-700 - Attention without alarm, stock alerts */
+  --color-error: #8B0000; /* red-800 - Clear problems, helpful guidance */
+  
+  /* Border Colors */
+  --color-border: #E5E5E5; /* gray-300 - Clean separation lines */
+  
+  /* Shadow Colors */
+  --shadow-subtle: rgba(0, 0, 0, 0.1); /* black with 10% opacity */
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body {
+    @apply bg-background text-text-primary antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+  }
+  
+  .font-accent {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-secondary px-6 py-3 font-semibold transition-all duration-300 ease-out hover:bg-accent;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary text-primary border border-primary px-6 py-3 font-semibold transition-all duration-300 ease-out hover:bg-background;
+  }
+  
+  .card {
+    @apply bg-surface shadow-subtle rounded-none p-6;
+  }
+  
+  .input-field {
+    @apply border border-border bg-secondary px-4 py-3 text-text-primary placeholder-text-secondary focus:outline-none focus:border-primary transition-colors duration-300;
+  }
+  
+  .hero-text {
+    @apply text-4xl md:text-6xl font-light tracking-tight;
+  }
+  
+  .section-padding {
+    @apply px-6 md:px-12 lg:px-24;
+  }
+}
+
+@layer utilities {
+  .text-shadow-subtle {
+    text-shadow: 0 1px 2px var(--shadow-subtle);
+  }
+  
+  .shadow-product {
+    box-shadow: 0 4px 12px var(--shadow-subtle);
+  }
+  
+  .transition-stellar {
+    transition: all 300ms ease-out;
+  }
+}

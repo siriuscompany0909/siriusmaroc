@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections - Sirius Fashion | Constellation de Mode</title>
+    <meta name="description" content="Explorez les collections Sirius Fashion : Femme, Homme, Unisexe et Éditions Limitées. Découvrez notre constellation de mode minimaliste avec filtres avancés et expérience immersive.">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsiriusfas2977back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9"></script>
+  <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+  </head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <header class="bg-secondary shadow-subtle sticky top-0 z-50">
+        <nav class="section-padding py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="w-8 h-8 mr-3" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="3" fill="#000000"/>
+                        <circle cx="16" cy="16" r="8" stroke="#000000" stroke-width="1" fill="none"/>
+                        <circle cx="16" cy="16" r="14" stroke="#000000" stroke-width="0.5" fill="none"/>
+                        <path d="M16 2L17 6L16 10L15 6Z" fill="#000000"/>
+                        <path d="M30 16L26 17L22 16L26 15Z" fill="#000000"/>
+                        <path d="M16 30L15 26L16 22L17 26Z" fill="#000000"/>
+                        <path d="M2 16L6 15L10 16L6 17Z" fill="#000000"/>
+                    </svg>
+                    <h1 class="text-2xl font-accent font-bold tracking-tight">SIRIUS</h1>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-stellar">Accueil</a>
+                    <a href="collection_pages.html" class="text-text-primary hover:text-accent transition-stellar font-medium">Collections</a>
+                    <a href="brand_story.html" class="text-text-secondary hover:text-primary transition-stellar">Notre Histoire</a>
+                    <a href="customer_account.html" class="text-text-secondary hover:text-primary transition-stellar">Compte</a>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="flex items-center space-x-4">
+                    <!-- Search Icon -->
+                    <button class="p-2 hover:bg-background transition-stellar rounded-full" aria-label="Rechercher">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </button>
+                    
+                    <!-- Wishlist Icon -->
+                    <button class="p-2 hover:bg-background transition-stellar rounded-full relative" aria-label="Liste de souhaits">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                        <span class="absolute -top-1 -right-1 bg-primary text-secondary text-xs rounded-full w-4 h-4 flex items-center justify-center">3</span>
+                    </button>
+                    
+                    <!-- Cart Icon -->
+                    <button class="p-2 hover:bg-background transition-stellar rounded-full relative" aria-label="Panier">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m0 0h8"/>
+                        </svg>
+                        <span class="absolute -top-1 -right-1 bg-primary text-secondary text-xs rounded-full w-4 h-4 flex items-center justify-center">2</span>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button class="md:hidden p-2 hover:bg-background transition-stellar rounded-full" aria-label="Menu mobile">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <section class="section-padding py-4 bg-surface border-b border-border">
+        <nav class="flex items-center space-x-2 text-sm" aria-label="Breadcrumb">
+            <a href="homepage.html" class="text-text-secondary hover:text-primary transition-stellar">Accueil</a>
+            <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+            <span class="text-text-primary font-medium">Collections</span>
+        </nav>
+    </section>
+
+    <!-- Collection Hero Banner -->
+    <section class="relative bg-primary text-secondary overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1701638490968-7264a2c66ff1" 
+                 alt="Collection de mode Sirius Fashion présentant des silhouettes élégantes en noir et blanc dans un environnement moderne et minimaliste" 
+                 class="w-full h-full object-cover opacity-50"
+                 loading="eager"
+                 onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+        </div>
+        
+        <div class="relative section-padding py-20 md:py-32">
+            <div class="max-w-4xl">
+                <h2 class="hero-text font-accent mb-6">
+                    Constellation<br>
+                    <span class="italic">de Mode</span>
+                </h2>
+                <p class="text-xl md:text-2xl font-light mb-8 max-w-2xl leading-relaxed">
+                    Explorez notre univers de créations où chaque pièce brille de son propre éclat, 
+                    formant une constellation d'élégance intemporelle.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Categories -->
+    <section class="section-padding py-12 bg-secondary">
+        <div class="flex flex-wrap gap-4 justify-center mb-8">
+            <button class="collection-filter active px-6 py-3 bg-primary text-secondary font-medium transition-stellar hover:bg-accent" data-filter="all">
+                Toutes les Collections
+            </button>
+            <button class="collection-filter px-6 py-3 bg-surface text-text-primary font-medium transition-stellar hover:bg-background border border-border" data-filter="femme">
+                Femme
+            </button>
+            <button class="collection-filter px-6 py-3 bg-surface text-text-primary font-medium transition-stellar hover:bg-background border border-border" data-filter="homme">
+                Homme
+            </button>
+            <button class="collection-filter px-6 py-3 bg-surface text-text-primary font-medium transition-stellar hover:bg-background border border-border" data-filter="unisexe">
+                Unisexe
+            </button>
+            <button class="collection-filter px-6 py-3 bg-surface text-text-primary font-medium transition-stellar hover:bg-background border border-border" data-filter="limited">
+                Éditions Limitées
+            </button>
+            <button class="collection-filter px-6 py-3 bg-surface text-text-primary font-medium transition-stellar hover:bg-background border border-border" data-filter="sale">
+                Soldes
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Content Area -->
+    <section class="section-padding py-8">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Filter Sidebar -->
+            <aside class="lg:w-1/4">
+                <div class="sticky top-24">
+                    <!-- Search Bar -->
+                    <div class="mb-6">
+                        <div class="relative">
+                            <input type="text" 
+                                   placeholder="Rechercher un produit..." 
+                                   class="input-field w-full pl-10"
+                                   id="productSearch"
+                                   aria-label="Rechercher un produit">
+                            <svg class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Filter Controls -->
+                    <div class="space-y-6">
+                        <!-- Price Filter -->
+                        <div class="filter-section">
+                            <button class="filter-toggle flex items-center justify-between w-full py-3 border-b border-border" data-target="price-filter">
+                                <h3 class="font-medium">Prix</h3>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="filter-content mt-4 space-y-3" id="price-filter">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-3" value="0-100">
+                                    <span class="text-text-secondary">0€ - 100€</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-3" value="100-250">
+                                    <span class="text-text-secondary">100€ - 250€</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-3" value="250-500">
+                                    <span class="text-text-secondary">250€ - 500€</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-3" value="500+">
+                                    <span class="text-text-secondary">500€+</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Size Filter -->
+                        <div class="filter-section">
+                            <button class="filter-toggle flex items-center justify-between w-full py-3 border-b border-border" data-target="size-filter">
+                                <h3 class="font-medium">Taille</h3>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="filter-content mt-4 grid grid-cols-3 gap-2" id="size-filter">
+                                <button class="size-filter border border-border py-2 text-center hover:bg-background transition-stellar" data-size="XS">XS</button>
+                                <button class="size-filter border border-border py-2 text-center hover:bg-background transition-stellar" data-size="S">S</button>
+                                <button class="size-filter border border-border py-2 text-center hover:bg-background transition-stellar" data-size="M">M</button>
+                                <button class="size-filter border border-border py-2 text-center hover:bg-background transition-stellar" data-size="L">L</button>
+                                <button class="size-filter border border-border py-2 text-center hover:bg-background transition-stellar" data-size="XL">XL</button>
+                                <button class="size-filter border border-border py-2 text-center hover:bg-background transition-stellar" data-size="XXL">XXL</button>
+                            </div>
+                        </div>
+
+                        <!-- Style Filter -->
+                        <div class="filter-section">
+                            <button class="filter-toggle flex items-center justify-between w-full py-3 border-b border-border" data-target="style-filter">
+                                <h3 class="font-medium">Style</h3>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="filter-content mt-4 space-y-3" id="style-filter">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-3" value="casual">
+                                    <span class="text-text-secondary">Casual</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-3" value="formal">
+                                    <span class="text-text-secondary">Formel</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-3" value="evening">
+                                    <span class="text-text-secondary">Soirée</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-3" value="sport">
+                                    <span class="text-text-secondary">Sport</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Clear Filters -->
+                        <button class="w-full btn-secondary text-center" id="clearFilters">
+                            Effacer les Filtres
+                        </button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Product Grid -->
+            <main class="lg:w-3/4">
+                <!-- Toolbar -->
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 gap-4">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-text-secondary">248 produits</span>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-text-secondary text-sm">Vue:</span>
+                            <button class="grid-view-btn p-2 bg-primary text-secondary" data-columns="3" aria-label="Vue 3 colonnes">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M3 3h6v6H3V3zm8 0h6v6h-6V3zm8 0h6v6h-6V3zM3 11h6v6H3v-6zm8 0h6v6h-6v-6zm8 0h6v6h-6v-6zM3 19h6v6H3v-6zm8 0h6v6h-6v-6zm8 0h6v6h-6v-6z"/>
+                                </svg>
+                            </button>
+                            <button class="grid-view-btn p-2 bg-surface text-text-primary hover:bg-background transition-stellar" data-columns="4" aria-label="Vue 4 colonnes">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M3 3h4v4H3V3zm6 0h4v4H9V3zm6 0h4v4h-4V3zm6 0h4v4h-4V3zM3 9h4v4H3V9zm6 0h4v4H9V9zm6 0h4v4h-4V9zm6 0h4v4h-4V9zM3 15h4v4H3v-4zm6 0h4v4H9v-4zm6 0h4v4h-4v-4zm6 0h4v4h-4v-4z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                        <select class="input-field" id="sortSelect" aria-label="Trier par">
+                            <option value="newest">Plus récent</option>
+                            <option value="price-low">Prix croissant</option>
+                            <option value="price-high">Prix décroissant</option>
+                            <option value="popular">Popularité</option>
+                            <option value="rating">Mieux notés</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="productGrid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card group cursor-pointer" data-category="femme" data-price="189" data-style="formal">
+                        <div class="relative overflow-hidden mb-4 aspect-[4/5]">
+                            <img src="https://images.unsplash.com/photo-1618137585931-3a70ff57fad0" 
+                                 alt="Robe élégante noire Sirius Fashion pour femme, coupe minimaliste et sophistiquée" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-stellar duration-500"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-10 transition-stellar"></div>
+                            
+                            <!-- Quick Actions -->
+                            <div class="absolute top-4 right-4 flex flex-col space-y-2 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar" aria-label="Ajouter aux favoris">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                </button>
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar quick-view" data-product="1" aria-label="Aperçu rapide">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <!-- Size Options -->
+                            <div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <div class="flex space-x-2">
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">S</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">M</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">L</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h3 class="font-medium text-text-primary group-hover:text-accent transition-stellar">Robe Stellaire Noire</h3>
+                            <p class="text-text-secondary text-sm">Collection Femme</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-semibold">189€</span>
+                                <div class="flex items-center space-x-1">
+                                    <div class="flex space-x-1">
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="text-text-secondary text-xs">(24)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="product-card group cursor-pointer" data-category="homme" data-price="245" data-style="formal">
+                        <div class="relative overflow-hidden mb-4 aspect-[4/5]">
+                            <img src="https://images.unsplash.com/photo-1721824288192-99cc195384ca" 
+                                 alt="Costume élégant noir Sirius Fashion pour homme, coupe moderne et minimaliste" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-stellar duration-500"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-10 transition-stellar"></div>
+                            
+                            <!-- Quick Actions -->
+                            <div class="absolute top-4 right-4 flex flex-col space-y-2 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar" aria-label="Ajouter aux favoris">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                </button>
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar quick-view" data-product="2" aria-label="Aperçu rapide">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <!-- Size Options -->
+                            <div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <div class="flex space-x-2">
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">M</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">L</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">XL</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h3 class="font-medium text-text-primary group-hover:text-accent transition-stellar">Costume Cosmos Noir</h3>
+                            <p class="text-text-secondary text-sm">Collection Homme</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-semibold">245€</span>
+                                <div class="flex items-center space-x-1">
+                                    <div class="flex space-x-1">
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-border" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="text-text-secondary text-xs">(18)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="product-card group cursor-pointer" data-category="unisexe" data-price="129" data-style="casual">
+                        <div class="relative overflow-hidden mb-4 aspect-[4/5]">
+                            <img src="https://images.unsplash.com/photo-1701638490968-7264a2c66ff1" 
+                                 alt="T-shirt unisexe blanc Sirius Fashion, design minimaliste et coupe moderne" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-stellar duration-500"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-10 transition-stellar"></div>
+                            
+                            <!-- Quick Actions -->
+                            <div class="absolute top-4 right-4 flex flex-col space-y-2 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar" aria-label="Ajouter aux favoris">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                </button>
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar quick-view" data-product="3" aria-label="Aperçu rapide">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <!-- Size Options -->
+                            <div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <div class="flex space-x-2">
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">XS</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">S</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">M</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">L</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h3 class="font-medium text-text-primary group-hover:text-accent transition-stellar">T-Shirt Étoile Blanche</h3>
+                            <p class="text-text-secondary text-sm">Collection Unisexe</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-semibold">129€</span>
+                                <div class="flex items-center space-x-1">
+                                    <div class="flex space-x-1">
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="text-text-secondary text-xs">(31)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="product-card group cursor-pointer" data-category="limited" data-price="399" data-style="evening">
+                        <div class="relative overflow-hidden mb-4 aspect-[4/5]">
+                            <img src="https://images.unsplash.com/photo-1553061625-5996e4721a17" 
+                                 alt="Veste édition limitée Sirius Fashion, design exclusif noir avec détails architecturaux" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-stellar duration-500"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-10 transition-stellar"></div>
+                            
+                            <!-- Limited Edition Badge -->
+                            <div class="absolute top-4 left-4 bg-primary text-secondary px-3 py-1 text-xs font-medium">
+                                ÉDITION LIMITÉE
+                            </div>
+                            
+                            <!-- Quick Actions -->
+                            <div class="absolute top-4 right-4 flex flex-col space-y-2 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar" aria-label="Ajouter aux favoris">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                </button>
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar quick-view" data-product="4" aria-label="Aperçu rapide">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <!-- Size Options -->
+                            <div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <div class="flex space-x-2">
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">S</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">M</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">L</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h3 class="font-medium text-text-primary group-hover:text-accent transition-stellar">Veste Constellation Noire</h3>
+                            <p class="text-text-secondary text-sm">Édition Stellaire Limitée</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-semibold">399€</span>
+                                <div class="flex items-center space-x-1">
+                                    <div class="flex space-x-1">
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="text-text-secondary text-xs">(12)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="product-card group cursor-pointer" data-category="sale" data-price="89" data-style="casual">
+                        <div class="relative overflow-hidden mb-4 aspect-[4/5]">
+                            <img src="https://images.unsplash.com/photo-1601017993089-99e8251bb99a" 
+                                 alt="Pantalon en solde Sirius Fashion, coupe moderne et confortable en noir" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-stellar duration-500"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-10 transition-stellar"></div>
+                            
+                            <!-- Sale Badge -->
+                            <div class="absolute top-4 left-4 bg-error text-secondary px-3 py-1 text-xs font-medium">
+                                -30%
+                            </div>
+                            
+                            <!-- Quick Actions -->
+                            <div class="absolute top-4 right-4 flex flex-col space-y-2 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar" aria-label="Ajouter aux favoris">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                </button>
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar quick-view" data-product="5" aria-label="Aperçu rapide">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <!-- Size Options -->
+                            <div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <div class="flex space-x-2">
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">S</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">M</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">L</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h3 class="font-medium text-text-primary group-hover:text-accent transition-stellar">Pantalon Galaxie Noir</h3>
+                            <p class="text-text-secondary text-sm">Collection Soldes</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-lg font-semibold">89€</span>
+                                    <span class="text-text-secondary line-through text-sm">127€</span>
+                                </div>
+                                <div class="flex items-center space-x-1">
+                                    <div class="flex space-x-1">
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-border" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="text-text-secondary text-xs">(27)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="product-card group cursor-pointer" data-category="femme" data-price="159" data-style="casual">
+                        <div class="relative overflow-hidden mb-4 aspect-[4/5]">
+                            <img src="https://images.unsplash.com/photo-1638879706389-59490f8b28a3" 
+                                 alt="Chemisier blanc élégant Sirius Fashion pour femme, style minimaliste et moderne" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-stellar duration-500"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-10 transition-stellar"></div>
+                            
+                            <!-- Quick Actions -->
+                            <div class="absolute top-4 right-4 flex flex-col space-y-2 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar" aria-label="Ajouter aux favoris">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                </button>
+                                <button class="p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar quick-view" data-product="6" aria-label="Aperçu rapide">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <!-- Size Options -->
+                            <div class="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-stellar">
+                                <div class="flex space-x-2">
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">XS</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">S</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">M</button>
+                                    <button class="size-option px-2 py-1 bg-secondary text-xs border border-border hover:bg-background transition-stellar">L</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-2">
+                            <h3 class="font-medium text-text-primary group-hover:text-accent transition-stellar">Chemisier Lumière Blanche</h3>
+                            <p class="text-text-secondary text-sm">Collection Femme</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-semibold">159€</span>
+                                <div class="flex items-center space-x-1">
+                                    <div class="flex space-x-1">
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                        <svg class="w-4 h-4 fill-current text-border" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="text-text-secondary text-xs">(19)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="text-center mt-12">
+                    <button class="btn-secondary" id="loadMoreBtn">
+                        Charger Plus de Produits
+                    </button>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <!-- Recently Viewed -->
+    <section class="section-padding py-16 bg-surface">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-2xl font-accent font-light mb-8">Récemment Consultés</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                <!-- Recently Viewed Item 1 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden mb-3 aspect-[4/5]">
+                        <img src="https://images.unsplash.com/photo-1618137585931-3a70ff57fad0" 
+                             alt="Produit récemment consulté - Robe noire élégante Sirius Fashion" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-stellar duration-500"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Robe Stellaire</h4>
+                    <p class="text-text-secondary text-xs">189€</p>
+                </div>
+
+                <!-- Recently Viewed Item 2 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden mb-3 aspect-[4/5]">
+                        <img src="https://images.unsplash.com/photo-1564518160120-94178fcdf5d4" 
+                             alt="Produit récemment consulté - Costume noir moderne Sirius Fashion" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-stellar duration-500"
+                             loading="lazy"
+                             onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                    </div>
+                    <h4 class="text-sm font-medium mb-1">Costume Cosmos</h4>
+                    <p class="text-text-secondary text-xs">245€</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick View Modal -->
+    <div class="fixed inset-0 bg-primary bg-opacity-50 z-50 hidden" id="quickViewModal">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-secondary max-w-4xl w-full max-h-screen overflow-y-auto">
+                <div class="flex flex-col md:flex-row">
+                    <!-- Product Image -->
+                    <div class="md:w-1/2">
+                        <div class="relative aspect-square">
+                            <img id="quickViewImage" 
+                                 src="" 
+                                 alt="Aperçu rapide du produit Sirius Fashion" 
+                                 class="w-full h-full object-cover"
+                                 onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <button class="absolute top-4 right-4 p-2 bg-secondary shadow-subtle hover:bg-background transition-stellar" id="closeQuickView" aria-label="Fermer l'aperçu">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Details -->
+                    <div class="md:w-1/2 p-8">
+                        <h3 id="quickViewTitle" class="text-2xl font-accent font-light mb-4">Nom du Produit</h3>
+                        <p id="quickViewCategory" class="text-text-secondary mb-4">Collection</p>
+                        <div class="flex items-center mb-6">
+                            <span id="quickViewPrice" class="text-2xl font-semibold mr-4">Prix</span>
+                            <div class="flex items-center space-x-1">
+                                <div class="flex space-x-1">
+                                    <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current text-warning" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-text-secondary text-sm">(24 avis)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-medium mb-3">Taille</h4>
+                            <div class="grid grid-cols-4 gap-2">
+                                <button class="size-select border border-border py-2 text-center hover:bg-background transition-stellar" data-size="XS">XS</button>
+                                <button class="size-select border border-border py-2 text-center hover:bg-background transition-stellar" data-size="S">S</button>
+                                <button class="size-select border border-border py-2 text-center hover:bg-background transition-stellar" data-size="M">M</button>
+                                <button class="size-select border border-border py-2 text-center hover:bg-background transition-stellar" data-size="L">L</button>
+                            </div>
+                        </div>
+                        
+                        <div class="flex space-x-4 mb-6">
+                            <button class="btn-primary flex-1">Ajouter au Panier</button>
+                            <button class="btn-secondary px-4" aria-label="Ajouter aux favoris">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        
+                        <a href="product_detail.html" class="inline-flex items-center text-primary hover:text-accent transition-stellar">
+                            Voir les Détails Complets
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-secondary section-padding py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+            <!-- Brand Column -->
+            <div>
+                <div class="flex items-center mb-6">
+                    <svg class="w-8 h-8 mr-3" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="3" fill="#FFFFFF"/>
+                        <circle cx="16" cy="16" r="8" stroke="#FFFFFF" stroke-width="1" fill="none"/>
+                        <circle cx="16" cy="16" r="14" stroke="#FFFFFF" stroke-width="0.5" fill="none"/>
+                        <path d="M16 2L17 6L16 10L15 6Z" fill="#FFFFFF"/>
+                        <path d="M30 16L26 17L22 16L26 15Z" fill="#FFFFFF"/>
+                        <path d="M16 30L15 26L16 22L17 26Z" fill="#FFFFFF"/>
+                        <path d="M2 16L6 15L10 16L6 17Z" fill="#FFFFFF"/>
+                    </svg>
+                    <h4 class="text-xl font-accent font-bold">SIRIUS</h4>
+                </div>
+                <p class="text-gray-300 mb-4">
+                    L'étoile polaire de la mode contemporaine, où l'élégance rencontre l'intemporel.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="javascript:void(0)" class="hover:text-gray-300 transition-stellar" aria-label="Instagram">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 6.62 5.367 11.987 11.988 11.987s11.987-5.367 11.987-11.987C24.004 5.367 18.637.001 12.017.001zM8.449 16.988c-1.297 0-2.448-.49-3.321-1.297C4.198 14.553 3.708 13.402 3.708 12.105s.49-2.448 1.42-3.321c.873-.873 2.024-1.297 3.321-1.297s2.448.424 3.321 1.297c.93.873 1.42 2.024 1.42 3.321s-.49 2.448-1.42 3.321c-.873.807-2.024 1.297-3.321 1.297zm7.83-9.756h-1.297V5.935h1.297v1.297zm0 0"/>
+                        </svg>
+                    </a>
+                    <a href="javascript:void(0)" class="hover:text-gray-300 transition-stellar" aria-label="Facebook">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                    <a href="javascript:void(0)" class="hover:text-gray-300 transition-stellar" aria-label="Twitter">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Collections -->
+            <div>
+                <h5 class="font-semibold mb-4">Collections</h5>
+                <ul class="space-y-2 text-gray-300">
+                    <li><a href="collection_pages.html" class="hover:text-secondary transition-stellar">Femme</a></li>
+                    <li><a href="collection_pages.html" class="hover:text-secondary transition-stellar">Homme</a></li>
+                    <li><a href="collection_pages.html" class="hover:text-secondary transition-stellar">Unisexe</a></li>
+                    <li><a href="collection_pages.html" class="hover:text-secondary transition-stellar">Éditions Limitées</a></li>
+                    <li><a href="collection_pages.html" class="hover:text-secondary transition-stellar">Nouveautés</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h5 class="font-semibold mb-4">Services</h5>
+                <ul class="space-y-2 text-gray-300">
+                    <li><a href="javascript:void(0)" class="hover:text-secondary transition-stellar">Guide des Tailles</a></li>
+                    <li><a href="javascript:void(0)" class="hover:text-secondary transition-stellar">Styling Personnel</a></li>
+                    <li><a href="javascript:void(0)" class="hover:text-secondary transition-stellar">Programme VIP</a></li>
+                    <li><a href="javascript:void(0)" class="hover:text-secondary transition-stellar">Retours & Échanges</a></li>
+                    <li><a href="javascript:void(0)" class="hover:text-secondary transition-stellar">Support Client</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h5 class="font-semibold mb-4">Contact</h5>
+                <ul class="space-y-2 text-gray-300">
+                    <li>
+                        <a href="mailto:contact@sirius-fashion.fr" class="hover:text-secondary transition-stellar">
+                            contact@sirius-fashion.fr
+                        </a>
+                    </li>
+                    <li>
+                        <a href="tel:+33142857394" class="hover:text-secondary transition-stellar">
+                            +33 1 42 85 73 94
+                        </a>
+                    </li>
+                    <li class="text-gray-300">
+                        75001 Paris, France
+                    </li>
+                    <li>
+                        <a href="javascript:void(0)" class="hover:text-secondary transition-stellar">
+                            Chat en Direct
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="border-t border-gray-800 pt-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-300 text-sm mb-4 md:mb-0">
+                    © 2025 Sirius Fashion. Tous droits réservés.
+                </p>
+                <div class="flex space-x-6 text-sm text-gray-300">
+                    <a href="javascript:void(0)" class="hover:text-secondary transition-stellar">Politique de Confidentialité</a>
+                    <a href="javascript:void(0)" class="hover:text-secondary transition-stellar">Conditions d'Utilisation</a>
+                    <a href="javascript:void(0)" class="hover:text-secondary transition-stellar">Accessibilité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay (Hidden by default) -->
+    <div class="fixed inset-0 bg-primary text-secondary z-50 hidden" id="mobileMenu">
+        <div class="section-padding py-6">
+            <div class="flex justify-between items-center mb-8">
+                <div class="flex items-center">
+                    <svg class="w-8 h-8 mr-3" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="3" fill="#FFFFFF"/>
+                        <circle cx="16" cy="16" r="8" stroke="#FFFFFF" stroke-width="1" fill="none"/>
+                        <circle cx="16" cy="16" r="14" stroke="#FFFFFF" stroke-width="0.5" fill="none"/>
+                        <path d="M16 2L17 6L16 10L15 6Z" fill="#FFFFFF"/>
+                        <path d="M30 16L26 17L22 16L26 15Z" fill="#FFFFFF"/>
+                        <path d="M16 30L15 26L16 22L17 26Z" fill="#FFFFFF"/>
+                        <path d="M2 16L6 15L10 16L6 17Z" fill="#FFFFFF"/>
+                    </svg>
+                    <h1 class="text-2xl font-accent font-bold">SIRIUS</h1>
+                </div>
+                <button class="p-2" id="closeMobileMenu" aria-label="Fermer le menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <nav class="space-y-6">
+                <a href="homepage.html" class="block text-xl py-2">Accueil</a>
+                <a href="collection_pages.html" class="block text-xl font-medium py-2">Collections</a>
+                <a href="brand_story.html" class="block text-xl py-2">Notre Histoire</a>
+                <a href="customer_account.html" class="block text-xl py-2">Compte</a>
+            </nav>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu functionality
+        const mobileMenuButton = document.querySelector('[aria-label="Menu mobile"]');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMobileMenu = document.getElementById('closeMobileMenu');
+
+        mobileMenuButton?.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+        });
+
+        closeMobileMenu?.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+
+        // Collection filter functionality
+        const collectionFilters = document.querySelectorAll('.collection-filter');
+        const productCards = document.querySelectorAll('.product-card');
+
+        collectionFilters.forEach(filter => {
+            filter.addEventListener('click', () => {
+                // Remove active class from all filters
+                collectionFilters.forEach(f => {
+                    f.classList.remove('active', 'bg-primary', 'text-secondary');
+                    f.classList.add('bg-surface', 'text-text-primary', 'border', 'border-border');
+                });
+                
+                // Add active class to clicked filter
+                filter.classList.add('active', 'bg-primary', 'text-secondary');
+                filter.classList.remove('bg-surface', 'text-text-primary', 'border', 'border-border');
+                
+                const filterValue = filter.dataset.filter;
+                
+                // Filter products
+                productCards.forEach(card => {
+                    if (filterValue === 'all' || card.dataset.category === filterValue) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Filter toggle functionality
+        const filterToggles = document.querySelectorAll('.filter-toggle');
+        
+        filterToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const target = document.getElementById(toggle.dataset.target);
+                const arrow = toggle.querySelector('svg');
+                
+                if (target.style.display === 'none' || target.style.display === '') {
+                    target.style.display = 'block';
+                    arrow.style.transform = 'rotate(180deg)';
+                } else {
+                    target.style.display = 'none';
+                    arrow.style.transform = 'rotate(0deg)';
+                }
+            });
+        });
+
+        // Size filter functionality
+        const sizeFilters = document.querySelectorAll('.size-filter');
+        
+        sizeFilters.forEach(sizeBtn => {
+            sizeBtn.addEventListener('click', () => {
+                sizeBtn.classList.toggle('bg-primary');
+                sizeBtn.classList.toggle('text-secondary');
+                sizeBtn.classList.toggle('bg-surface');
+                sizeBtn.classList.toggle('text-text-primary');
+            });
+        });
+
+        // Grid view functionality
+        const gridViewBtns = document.querySelectorAll('.grid-view-btn');
+        const productGrid = document.getElementById('productGrid');
+        
+        gridViewBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                gridViewBtns.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-secondary');
+                    b.classList.add('bg-surface', 'text-text-primary');
+                });
+                
+                // Add active class to clicked button
+                btn.classList.add('bg-primary', 'text-secondary');
+                btn.classList.remove('bg-surface', 'text-text-primary');
+                
+                const columns = btn.dataset.columns;
+                
+                // Update grid classes
+                productGrid.className = productGrid.className.replace(/grid-cols-\d+/g, '');
+                productGrid.classList.add(`grid-cols-1`, `md:grid-cols-2`, `lg:grid-cols-${columns}`);
+            });
+        });
+
+        // Quick view functionality
+        const quickViewBtns = document.querySelectorAll('.quick-view');
+        const quickViewModal = document.getElementById('quickViewModal');
+        const closeQuickView = document.getElementById('closeQuickView');
+        
+        const productData = {
+            1: {
+                title: 'Robe Stellaire Noire',
+                category: 'Collection Femme',
+                price: '189€',
+                image: 'https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=800'
+            },
+            2: {
+                title: 'Costume Cosmos Noir',
+                category: 'Collection Homme',
+                price: '245€',
+                image: 'https://images.pixabay.com/photo/2016/11/29/09/00/dressing-1868214_1280.jpg'
+            },
+            3: {
+                title: 'T-Shirt Étoile Blanche',
+                category: 'Collection Unisexe',
+                price: '129€',
+                image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.0.3'
+            },
+            4: {
+                title: 'Veste Constellation Noire',
+                category: 'Édition Stellaire Limitée',
+                price: '399€',
+                image: 'https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=800'
+            },
+            5: {
+                title: 'Pantalon Galaxie Noir',
+                category: 'Collection Soldes',
+                price: '89€',
+                image: 'https://images.pixabay.com/photo/2017/08/01/11/48/woman-2564660_1280.jpg'
+            },
+            6: {
+                title: 'Chemisier Lumière Blanche',
+                category: 'Collection Femme',
+                price: '159€',
+                image: 'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=1288&auto=format&fit=crop&ixlib=rb-4.0.3'
+            }
+        };
+        
+        quickViewBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const productId = btn.dataset.product;
+                const product = productData[productId];
+                
+                if (product) {
+                    document.getElementById('quickViewTitle').textContent = product.title;
+                    document.getElementById('quickViewCategory').textContent = product.category;
+                    document.getElementById('quickViewPrice').textContent = product.price;
+                    document.getElementById('quickViewImage').src = product.image;
+                    document.getElementById('quickViewImage').alt = `Aperçu rapide - ${product.title}`;
+                    
+                    quickViewModal.classList.remove('hidden');
+                }
+            });
+        });
+        
+        closeQuickView?.addEventListener('click', () => {
+            quickViewModal.classList.add('hidden');
+        });
+        
+        quickViewModal?.addEventListener('click', (e) => {
+            if (e.target === quickViewModal) {
+                quickViewModal.classList.add('hidden');
+            }
+        });
+
+        // Size selection in quick view
+        const sizeSelects = document.querySelectorAll('.size-select');
+        
+        sizeSelects.forEach(sizeBtn => {
+            sizeBtn.addEventListener('click', () => {
+                // Remove active class from all size buttons
+                sizeSelects.forEach(btn => {
+                    btn.classList.remove('bg-primary', 'text-secondary');
+                    btn.classList.add('bg-secondary', 'text-text-primary');
+                });
+                
+                // Add active class to clicked button
+                sizeBtn.classList.add('bg-primary', 'text-secondary');
+                sizeBtn.classList.remove('bg-secondary', 'text-text-primary');
+            });
+        });
+
+        // Clear filters functionality
+        const clearFiltersBtn = document.getElementById('clearFilters');
+        
+        clearFiltersBtn?.addEventListener('click', () => {
+            // Reset collection filters
+            collectionFilters.forEach(f => {
+                f.classList.remove('active', 'bg-primary', 'text-secondary');
+                f.classList.add('bg-surface', 'text-text-primary', 'border', 'border-border');
+            });
+            collectionFilters[0].classList.add('active', 'bg-primary', 'text-secondary');
+            collectionFilters[0].classList.remove('bg-surface', 'text-text-primary', 'border', 'border-border');
+            
+            // Reset checkboxes
+            document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+                checkbox.checked = false;
+            });
+            
+            // Reset size filters
+            sizeFilters.forEach(sizeBtn => {
+                sizeBtn.classList.remove('bg-primary', 'text-secondary');
+                sizeBtn.classList.add('bg-surface', 'text-text-primary');
+            });
+            
+            // Show all products
+            productCards.forEach(card => {
+                card.style.display = 'block';
+            });
+        });
+
+        // Product search functionality
+        const productSearch = document.getElementById('productSearch');
+        
+        productSearch?.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            productCards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const category = card.querySelector('p').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || category.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Sort functionality
+        const sortSelect = document.getElementById('sortSelect');
+        
+        sortSelect?.addEventListener('change', (e) => {
+            const sortValue = e.target.value;
+            const productGrid = document.getElementById('productGrid');
+            const products = Array.from(productCards);
+            
+            products.sort((a, b) => {
+                switch (sortValue) {
+                    case 'price-low':
+                        return parseInt(a.dataset.price) - parseInt(b.dataset.price);
+                    case 'price-high':
+                        return parseInt(b.dataset.price) - parseInt(a.dataset.price);
+                    case 'popular':
+                        // Mock popularity based on review count
+                        const aReviews = parseInt(a.querySelector('.text-xs').textContent.match(/\d+/)[0]);
+                        const bReviews = parseInt(b.querySelector('.text-xs').textContent.match(/\d+/)[0]);
+                        return bReviews - aReviews;
+                    case 'rating':
+                        // All products have 4-5 stars, so maintain current order
+                        return 0;
+                    default: // newest
+                        return 0;
+                }
+            });
+            
+            // Re-append sorted products
+            products.forEach(product => {
+                productGrid.appendChild(product);
+            });
+        });
+
+        // Load more functionality
+        const loadMoreBtn = document.getElementById('loadMoreBtn');
+        let loadCount = 0;
+        
+        loadMoreBtn?.addEventListener('click', () => {
+            loadCount++;
+            if (loadCount >= 2) {
+                loadMoreBtn.textContent = 'Tous les produits chargés';
+                loadMoreBtn.disabled = true;
+                loadMoreBtn.classList.add('opacity-50', 'cursor-not-allowed');
+            } else {
+                loadMoreBtn.textContent = 'Chargement...';
+                setTimeout(() => {
+                    loadMoreBtn.textContent = 'Charger Plus de Produits';
+                }, 1000);
+            }
+        });
+
+        // Product card click to navigate to product detail
+        productCards.forEach(card => {
+            card.addEventListener('click', (e) => {
+                // Don't navigate if clicking on quick action buttons
+                if (!e.target.closest('.quick-view') && !e.target.closest('button')) {
+                    window.location.href = 'product_detail.html';
+                }
+            });
+        });
+
+        // Initialize filter states
+        document.addEventListener('DOMContentLoaded', () => {
+            // Show all filter content by default
+            document.querySelectorAll('.filter-content').forEach(content => {
+                content.style.display = 'block';
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
